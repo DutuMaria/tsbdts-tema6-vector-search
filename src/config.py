@@ -1,0 +1,17 @@
+DB_USER     = "vecuser"
+DB_PASSWORD = "Parola123"
+DB_HOST     = "localhost"
+DB_PORT     = 1521
+DB_SERVICE  = "FREEPDB1"
+
+EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+VECTOR_DIM      = 384
+
+THRESHOLD_DUPLICATE    = 0.95
+THRESHOLD_VERY_SIMILAR = 0.80
+THRESHOLD_SIMILAR      = 0.60
+
+CHUNK_SIZE    = 512
+CHUNK_OVERLAP = 50
+
+DOCUMENTS_FOLDER = "documents"
