@@ -19,7 +19,7 @@ This application automatically detects similar or duplicate documents using **Or
                  │
    ┌─────────────▼─────────────┐
    │      Python Backend       │
-   │  indexing.py / detection.py│
+   │  indexing.py/detection.py │
    └─────────────┬─────────────┘
                  │
    ┌─────────────▼─────────────┐
